@@ -1,0 +1,9 @@
+{
+  "name": "gimt-artwork",
+  "private": true,
+  "dependencies": {
+    "@expo-google-fonts/noto-sans": "0.4.2",
+    "@imgly/background-removal-node": "1.4.5",
+    "opentype.js": "2.0.2"
+  }
+}

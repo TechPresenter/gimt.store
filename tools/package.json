@@ -1,0 +1,1 @@
+{"name":"gimt-tools","private":true,"type":"module","dependencies":{"pdf-lib":"^1.17.1","playwright-core":"^1.66.1","sharp":"^0.35.6"}}
