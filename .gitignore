@@ -1,0 +1,33 @@
+# Passwords and keys: only the .example files belong here
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.sql.gz
+*.gimtbackup
+
+# Private data of a running shop: backups, paid e-books, logs, courier labels
+backend/storage/*
+!backend/storage/.gitignore
+
+# Made by a tool. dist/ holds the packages for the server with its secret
+.runtime/
+dist/
+node_modules/
+.next/
+.next-*/
+out/
+backend/public/media/cache/
+frontend/next-env.d.ts
+frontend/tsconfig.alt.json
+*.tsbuildinfo
+*.log
+.claude/settings.local.json
+
+# Draft of the panel with the name of a person on it
+design/admin-dashboard.webp
+
+.DS_Store
+Thumbs.db

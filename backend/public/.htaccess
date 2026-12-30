@@ -1,0 +1,41 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_authz_core.c>
+    Require all granted
+    <FilesMatch "^\.">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+
+# LiteSpeed runs on shared hosting, where the limits of the plan are higher than these.
+<IfModule !LiteSpeed>
+    <IfModule php_module>
+        php_value upload_max_filesize 110M
+        php_value post_max_size 112M
+        php_value max_execution_time 60
+    </IfModule>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Apache and LiteSpeed keep this header from PHP; Shadowfax sends its token in it
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Dotfiles and folders, anything executable inside media/, and everything there that is not a picture
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+    RewriteRule ^media/.*\.(php\d?|phtml|phar|pht|cgi|pl|py|sh)([./]|$) - [F,L,NC]
+    RewriteRule ^media/(?!.*\.(?:webp|png|jpe?g|svg)$) - [F,L,NC]
+
+    # A resized image that already exists is served without PHP
+    RewriteCond %{DOCUMENT_ROOT}/media/cache/w$1/$2.webp -f
+    RewriteRule ^media/w(\d+)/(.+)$ media/cache/w$1/$2.webp [L]
+
+    # For LiteSpeed: what was begun is finished when the browser goes away, and answers never go into its page cache
+    RewriteRule ^(?:api|feeds)/ - [E=noabort:1,E=Cache-Control:no-cache]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>

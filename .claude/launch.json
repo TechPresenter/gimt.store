@@ -1,0 +1,9 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "db", "runtimeExecutable": "node", "runtimeArgs": ["tools/dev-db.mjs"], "port": 3311 },
+    { "name": "api", "runtimeExecutable": "node", "runtimeArgs": ["tools/dev-api.mjs"], "port": 8095 },
+    { "name": "web", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "frontend", "run", "dev"], "port": 3100 },
+    { "name": "site", "runtimeExecutable": "node", "runtimeArgs": ["tools/serve-build.mjs"], "port": 3100 }
+  ]
+}
