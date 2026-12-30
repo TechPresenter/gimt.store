@@ -1,0 +1,2400 @@
+{
+    "hi": {
+        "Free Shipping on Orders Above {free_shipping_above}": "{free_shipping_above} से ऊपर के ऑर्डर पर मुफ़्त डिलीवरी",
+        "Download GIMT.Store App": "GIMT.Store ऐप डाउनलोड करें",
+        "Bulk Order for Schools & Colleges": "स्कूल और कॉलेज के लिए थोक ऑर्डर",
+        "Support: {support_phone}": "सहायता: {support_phone}",
+        "Search for Books, E-books, Stationery, Exams, Courses...": "किताबें, ई-बुक, स्टेशनरी, परीक्षा, कोर्स खोजें...",
+        "Books": "किताबें",
+        "E-books": "ई-बुक",
+        "Stationery": "स्टेशनरी",
+        "Exam Prep": "परीक्षा तैयारी",
+        "Student Essentials": "छात्र सामग्री",
+        "STEM & Kits": "STEM किट",
+        "Electronics": "इलेक्ट्रॉनिक्स",
+        "Office Supplies": "ऑफ़िस सामग्री",
+        "Offers": "ऑफ़र",
+        "Schools & Bulk Order": "स्कूल और थोक ऑर्डर",
+        "School Books": "स्कूल की किताबें",
+        "College Books": "कॉलेज की किताबें",
+        "Competitive": "प्रतियोगी परीक्षा",
+        "Art & Craft": "कला और क्राफ़्ट",
+        "Student": "छात्र",
+        "Books by Exam": "परीक्षा के अनुसार किताबें",
+        "Bestselling Books": "सबसे ज़्यादा बिकने वाली किताबें",
+        "Shop by Category": "श्रेणी के अनुसार खरीदें",
+        "Shop by Class, Course or Exam": "कक्षा, कोर्स या परीक्षा के अनुसार खरीदें",
+        "Competitive Exam Preparation": "प्रतियोगी परीक्षा की तैयारी",
+        "Stationery Essentials": "ज़रूरी स्टेशनरी",
+        "Digital E-books Collection": "डिजिटल ई-बुक कलेक्शन",
+        "Trending Educational Products": "ट्रेंडिंग शैक्षणिक उत्पाद",
+        "Student Combo Kits": "स्टूडेंट कॉम्बो किट",
+        "Top Brands & Publishers": "प्रमुख ब्रांड और प्रकाशक",
+        "Special Offers": "विशेष ऑफ़र",
+        "Recently Viewed Products": "हाल में देखे गए उत्पाद",
+        "What Our Customers Say": "ग्राहकों की राय",
+        "View All": "सभी देखें",
+        "Free Shipping": "मुफ़्त डिलीवरी",
+        "On Orders Above {free_shipping_above}": "{free_shipping_above} से ऊपर के ऑर्डर पर",
+        "100% Genuine Products": "100% असली उत्पाद",
+        "Original & Trusted Titles": "मूल और भरोसेमंद किताबें",
+        "Easy Returns": "आसान वापसी",
+        "Hassle-free Returns": "बिना झंझट वापसी",
+        "Dedicated Support": "समर्पित सहायता",
+        "Bulk Orders": "थोक ऑर्डर",
+        "For Schools & Colleges": "स्कूल और कॉलेज के लिए",
+        "Exciting Offers": "शानदार ऑफ़र",
+        "Deals & Discounts Daily": "हर दिन डील और छूट",
+        "A trusted online destination for Books, E-books, Stationery, Exam Preparation, STEM Kits and all learning essentials for Students, Teachers and Educational Institutions.": "किताबें, ई-बुक, स्टेशनरी, परीक्षा तैयारी, STEM किट और पढ़ाई का हर ज़रूरी सामान: छात्रों, शिक्षकों और शैक्षणिक संस्थानों के लिए एक भरोसेमंद ऑनलाइन स्टोर।",
+        "Wide Range of Educational Products": "शैक्षणिक उत्पादों की बड़ी रेंज",
+        "Best Prices & Exclusive Offers": "अच्छी कीमतें और ख़ास ऑफ़र",
+        "Secure & Easy Shopping": "सुरक्षित और आसान खरीदारी",
+        "PAN India Delivery": "पूरे भारत में डिलीवरी",
+        "Popular Exams": "लोकप्रिय परीक्षाएँ",
+        "Quick Links": "ज़रूरी लिंक",
+        "For Institutions": "संस्थानों के लिए",
+        "Stay Updated": "अपडेट पाएँ",
+        "Subscribe to get new arrivals, exam updates, exclusive offers and learning resources.": "नए उत्पाद, परीक्षा अपडेट, ख़ास ऑफ़र और पढ़ाई की सामग्री की जानकारी पाने के लिए सब्सक्राइब करें।",
+        "Subscribe": "सब्सक्राइब",
+        "About Us": "हमारे बारे में",
+        "Blog & Study Tips": "ब्लॉग और पढ़ाई के टिप्स",
+        "Help Center / FAQs": "सहायता केंद्र / सवाल-जवाब",
+        "Track Your Order": "अपना ऑर्डर ट्रैक करें",
+        "Returns & Refunds": "वापसी और रिफ़ंड",
+        "Terms & Conditions": "नियम और शर्तें",
+        "Privacy Policy": "गोपनीयता नीति",
+        "Shipping Policy": "डिलीवरी नीति",
+        "Bulk Order / Institutional Buy": "थोक / संस्थागत खरीद",
+        "School & College Partnership": "स्कूल और कॉलेज साझेदारी",
+        "Customized Book Sets": "अपनी पसंद के बुक सेट",
+        "Lab & STEM Kits for Schools": "स्कूलों के लिए लैब और STEM किट",
+        "Request a Quote": "कोटेशन माँगें",
+        "Become a Vendor / Supplier": "विक्रेता / सप्लायर बनें",
+        "Secure Payments": "सुरक्षित भुगतान",
+        "{legal_line}. All Rights Reserved.": "{legal_line}. सर्वाधिकार सुरक्षित।"
+    },
+    "schema": 2,
+    "theme": {
+        "colors": {
+            "brand": "#6d28d9",
+            "accent": "#ffda45",
+            "heading": "#10112e",
+            "text": "#4a4b68",
+            "sale": "#e11d48",
+            "success": "#0b8a4b",
+            "star": "#f5a623",
+            "soft": "#f7f4fe",
+            "line": "#e9e7f3",
+            "page": "#ffffff",
+            "surface": "#ffffff"
+        },
+        "layout": {
+            "width": 1536,
+            "gutter": {
+                "desktop": 24,
+                "tablet": 24,
+                "phone": 16
+            },
+            "spacing": {
+                "desktop": 100,
+                "tablet": 100,
+                "phone": 100
+            },
+            "heading": {
+                "desktop": 100,
+                "tablet": 100,
+                "phone": 100
+            },
+            "body": {
+                "desktop": 100,
+                "tablet": 100,
+                "phone": 100
+            },
+            "listing": {
+                "columns": {
+                    "desktop": 5,
+                    "tablet": 3,
+                    "phone": 2
+                },
+                "filters": "left",
+                "card": "grid"
+            },
+            "product": {
+                "gallery": "below",
+                "details": "tabs",
+                "sticky_buy_box": true
+            },
+            "header": "designed"
+        },
+        "elements": {
+            "field": {
+                "radius": 10,
+                "height": "designed",
+                "style": "outline"
+            },
+            "badge": {
+                "radius": 6,
+                "style": "soft"
+            },
+            "icon": {
+                "stroke": 2
+            },
+            "shadow": 100,
+            "line_width": 1,
+            "heading_mark": "designed",
+            "link_underline": "hover",
+            "scrollbar": "browser"
+        },
+        "button": {
+            "style": "gradient",
+            "from": "#4a10bf",
+            "to": "#6a12e8",
+            "text": "#ffffff",
+            "radius": 10
+        },
+        "cart": {
+            "style": "designed",
+            "from": null,
+            "to": null,
+            "text": null,
+            "shape": "designed",
+            "icon": "cart",
+            "label": null,
+            "attention": "none",
+            "after": "message"
+        },
+        "fonts": {
+            "heading": "noto-sans",
+            "body": "noto-sans",
+            "heading_weight": 700,
+            "heading_scale": 100,
+            "body_scale": 100,
+            "heading_spacing": 0
+        },
+        "card": {
+            "radius": 12,
+            "shadow": "none",
+            "border": true,
+            "show_author": true,
+            "show_rating": true,
+            "show_discount": true,
+            "show_wishlist": true,
+            "button": "icon"
+        },
+        "motion": {
+            "level": "subtle",
+            "entrance": "none",
+            "duration": 500,
+            "card_hover": "lift",
+            "button_hover": "none"
+        }
+    },
+    "header": {
+        "logo": "/images/brand/logo.svg",
+        "favicon": null,
+        "share_image": null,
+        "logo_height": 47,
+        "background": "#ffffff",
+        "text": "#0b0b2b",
+        "topbar": {
+            "show": true,
+            "items": [
+                {
+                    "id": "top-shipping",
+                    "icon": "truck",
+                    "text": "Free Shipping on Orders Above {free_shipping_above}",
+                    "url": "/policies/shipping"
+                },
+                {
+                    "id": "top-app",
+                    "icon": "smartphone",
+                    "text": "Download GIMT.Store App",
+                    "url": "{app_url}"
+                },
+                {
+                    "id": "top-bulk",
+                    "icon": "clipboard-list",
+                    "text": "Bulk Order for Schools & Colleges",
+                    "url": "/bulk-order"
+                },
+                {
+                    "id": "top-support",
+                    "icon": "phone",
+                    "text": "Support: {support_phone}",
+                    "url": "tel:{support_phone}"
+                }
+            ],
+            "background": {
+                "type": "color",
+                "color": null,
+                "from": null,
+                "to": null,
+                "angle": 90,
+                "image": null,
+                "overlay": null,
+                "overlay_opacity": 0
+            },
+            "text": "#ffffff",
+            "show_language": true,
+            "show_currency": true
+        },
+        "search": {
+            "placeholder": "Search for Books, E-books, Stationery, Exams, Courses...",
+            "popular": []
+        },
+        "links": {
+            "track": true,
+            "wishlist": true,
+            "cart": true,
+            "account": true
+        },
+        "menu": {
+            "background": {
+                "type": "color",
+                "color": "#ffffff",
+                "from": null,
+                "to": null,
+                "angle": 90,
+                "image": null,
+                "overlay": null,
+                "overlay_opacity": 0
+            },
+            "text": "#0b0b2b",
+            "show_all_categories": true,
+            "items": [
+                {
+                    "id": "menu-books",
+                    "label": "Books",
+                    "kind": "category",
+                    "slug": "books-textbooks",
+                    "url": "/category/books-textbooks",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-ebooks",
+                    "label": "E-books",
+                    "kind": "category",
+                    "slug": "ebooks-digital-learning",
+                    "url": "/category/ebooks-digital-learning",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-stationery",
+                    "label": "Stationery",
+                    "kind": "category",
+                    "slug": "school-college-stationery",
+                    "url": "/category/school-college-stationery",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-exams",
+                    "label": "Exam Prep",
+                    "kind": "exams",
+                    "slug": null,
+                    "url": "/exams",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-essentials",
+                    "label": "Student Essentials",
+                    "kind": "category",
+                    "slug": "student-essentials",
+                    "url": "/category/student-essentials",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-stem",
+                    "label": "STEM & Kits",
+                    "kind": "category",
+                    "slug": "stem-educational-kits",
+                    "url": "/category/stem-educational-kits",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-electronics",
+                    "label": "Electronics",
+                    "kind": "category",
+                    "slug": "educational-electronics",
+                    "url": "/category/educational-electronics",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-office",
+                    "label": "Office Supplies",
+                    "kind": "category",
+                    "slug": "office-institutional-supplies",
+                    "url": "/category/office-institutional-supplies",
+                    "icon": null,
+                    "badge": null,
+                    "highlight": false,
+                    "hidden": false
+                },
+                {
+                    "id": "menu-offers",
+                    "label": "Offers",
+                    "kind": "link",
+                    "slug": null,
+                    "url": "/offers",
+                    "icon": "tag",
+                    "badge": null,
+                    "highlight": true,
+                    "hidden": false
+                }
+            ],
+            "button": {
+                "label": "Schools & Bulk Order",
+                "url": "/bulk-order",
+                "icon": "landmark"
+            }
+        }
+    },
+    "footer": {
+        "background": {
+            "type": "color",
+            "color": null,
+            "from": null,
+            "to": null,
+            "angle": 90,
+            "image": null,
+            "overlay": null,
+            "overlay_opacity": 0
+        },
+        "text": "#ffffff",
+        "accent": null,
+        "trust": {
+            "show": true,
+            "background": {
+                "type": "gradient",
+                "color": null,
+                "from": null,
+                "to": null,
+                "angle": 90,
+                "image": null,
+                "overlay": null,
+                "overlay_opacity": 0
+            },
+            "items": [
+                {
+                    "id": "promise-1",
+                    "icon": "truck",
+                    "title": "Free Shipping",
+                    "text": "On Orders Above {free_shipping_above}"
+                },
+                {
+                    "id": "promise-2",
+                    "icon": "shield-check",
+                    "title": "100% Genuine Products",
+                    "text": "Original & Trusted Titles"
+                },
+                {
+                    "id": "promise-3",
+                    "icon": "refresh-cw",
+                    "title": "Easy Returns",
+                    "text": "Hassle-free Returns"
+                },
+                {
+                    "id": "promise-4",
+                    "icon": "headphones",
+                    "title": "Dedicated Support",
+                    "text": "{support_hours}"
+                },
+                {
+                    "id": "promise-5",
+                    "icon": "landmark",
+                    "title": "Bulk Orders",
+                    "text": "For Schools & Colleges"
+                },
+                {
+                    "id": "promise-6",
+                    "icon": "badge-percent",
+                    "title": "Exciting Offers",
+                    "text": "Deals & Discounts Daily"
+                }
+            ]
+        },
+        "payments": {
+            "show": true,
+            "title": "Secure Payments",
+            "images": [
+                {
+                    "id": "pay-upi",
+                    "image": "/images/payments/upi.webp",
+                    "label": "UPI"
+                },
+                {
+                    "id": "pay-cashfree",
+                    "image": "/images/payments/cashfree.webp",
+                    "label": "Cashfree Payments"
+                },
+                {
+                    "id": "pay-visa",
+                    "image": "/images/payments/visa.webp",
+                    "label": "Visa"
+                },
+                {
+                    "id": "pay-mastercard",
+                    "image": "/images/payments/mastercard.webp",
+                    "label": "Mastercard"
+                },
+                {
+                    "id": "pay-rupay",
+                    "image": "/images/payments/rupay.webp",
+                    "label": "RuPay"
+                }
+            ]
+        },
+        "secure": {
+            "show": true,
+            "items": [
+                {
+                    "id": "secure-1",
+                    "icon": "shield-check",
+                    "title": "PCI DSS",
+                    "text": "Compliant"
+                },
+                {
+                    "id": "secure-2",
+                    "icon": "shield-check",
+                    "title": "SSL",
+                    "text": "Secured"
+                },
+                {
+                    "id": "secure-3",
+                    "icon": "award",
+                    "title": "100%",
+                    "text": "Secure Checkout"
+                }
+            ]
+        },
+        "apps": {
+            "show": true,
+            "title": "Download GIMT.Store App"
+        },
+        "contact": {
+            "show": true
+        },
+        "copyright": "© {year} {store_name}",
+        "legal": "{legal_line}. All Rights Reserved.",
+        "columns": [
+            {
+                "id": "footer-about",
+                "type": "about",
+                "title": "",
+                "logo": "/images/brand/logo-light.svg",
+                "text": "A trusted online destination for Books, E-books, Stationery, Exam Preparation, STEM Kits and all learning essentials for Students, Teachers and Educational Institutions.",
+                "points": [
+                    "Wide Range of Educational Products",
+                    "Best Prices & Exclusive Offers",
+                    "Secure & Easy Shopping",
+                    "PAN India Delivery"
+                ],
+                "image": "/images/footer/books-cap.webp"
+            },
+            {
+                "id": "footer-categories",
+                "type": "categories",
+                "title": "Shop by Category"
+            },
+            {
+                "id": "footer-exams",
+                "type": "exams",
+                "title": "Popular Exams"
+            },
+            {
+                "id": "footer-links",
+                "type": "links",
+                "title": "Quick Links",
+                "links": [
+                    {
+                        "id": "quick-1",
+                        "label": "About Us",
+                        "url": "/about",
+                        "icon": "user"
+                    },
+                    {
+                        "id": "quick-2",
+                        "label": "Blog & Study Tips",
+                        "url": "/blog",
+                        "icon": "newspaper"
+                    },
+                    {
+                        "id": "quick-3",
+                        "label": "Help Center / FAQs",
+                        "url": "/help",
+                        "icon": "headphones"
+                    },
+                    {
+                        "id": "quick-4",
+                        "label": "Track Your Order",
+                        "url": "/track-order",
+                        "icon": "truck"
+                    },
+                    {
+                        "id": "quick-5",
+                        "label": "Returns & Refunds",
+                        "url": "/policies/returns",
+                        "icon": "refresh-cw"
+                    },
+                    {
+                        "id": "quick-6",
+                        "label": "Terms & Conditions",
+                        "url": "/policies/terms",
+                        "icon": "shield-check"
+                    },
+                    {
+                        "id": "quick-7",
+                        "label": "Privacy Policy",
+                        "url": "/policies/privacy",
+                        "icon": "lock"
+                    },
+                    {
+                        "id": "quick-8",
+                        "label": "Shipping Policy",
+                        "url": "/policies/shipping",
+                        "icon": "scroll-text"
+                    }
+                ]
+            },
+            {
+                "id": "footer-institutions",
+                "type": "links",
+                "title": "For Institutions",
+                "links": [
+                    {
+                        "id": "institution-1",
+                        "label": "Bulk Order / Institutional Buy",
+                        "url": "/bulk-order?kind=bulk_order",
+                        "icon": "landmark"
+                    },
+                    {
+                        "id": "institution-2",
+                        "label": "School & College Partnership",
+                        "url": "/partnership",
+                        "icon": "users"
+                    },
+                    {
+                        "id": "institution-3",
+                        "label": "Customized Book Sets",
+                        "url": "/bulk-order?kind=custom_book_sets",
+                        "icon": "book-copy"
+                    },
+                    {
+                        "id": "institution-4",
+                        "label": "Lab & STEM Kits for Schools",
+                        "url": "/bulk-order?kind=lab_stem_kits",
+                        "icon": "flask-conical"
+                    },
+                    {
+                        "id": "institution-5",
+                        "label": "Request a Quote",
+                        "url": "/bulk-order",
+                        "icon": "message-square-quote"
+                    },
+                    {
+                        "id": "institution-6",
+                        "label": "Become a Vendor / Supplier",
+                        "url": "/become-a-vendor",
+                        "icon": "handshake"
+                    }
+                ]
+            },
+            {
+                "id": "footer-newsletter",
+                "type": "newsletter",
+                "title": "Stay Updated",
+                "text": "Subscribe to get new arrivals, exam updates, exclusive offers and learning resources.",
+                "button": "Subscribe",
+                "show_social": true
+            }
+        ]
+    },
+    "floating": {
+        "items": [
+            {
+                "id": "back-to-top",
+                "name": "Back to top",
+                "kind": "back_to_top",
+                "label": "Back to top",
+                "show_label": "never",
+                "icon": null,
+                "url": null,
+                "message": null,
+                "items": [],
+                "place": {
+                    "desktop": {
+                        "corner": "bottom-right",
+                        "x": 24,
+                        "y": 24
+                    },
+                    "tablet": {
+                        "corner": "bottom-right",
+                        "x": 12,
+                        "y": 16
+                    },
+                    "phone": {
+                        "corner": "bottom-right",
+                        "x": 12,
+                        "y": 16
+                    }
+                },
+                "size": "small",
+                "shape": "round",
+                "background": null,
+                "color": null,
+                "effect": "none",
+                "active": false,
+                "rules": {
+                    "devices": "all",
+                    "show_on": [],
+                    "hide_on": [],
+                    "audience": "all",
+                    "after_seconds": 0,
+                    "after_percent": 0,
+                    "hours": null,
+                    "starts_at": null,
+                    "ends_at": null
+                }
+            },
+            {
+                "id": "whatsapp",
+                "name": "WhatsApp chat",
+                "kind": "whatsapp",
+                "label": "Chat with us",
+                "show_label": "always",
+                "icon": null,
+                "url": null,
+                "message": "Hello {store_name}, I need help with",
+                "items": [],
+                "place": {
+                    "desktop": {
+                        "corner": "bottom-right",
+                        "x": 24,
+                        "y": 24
+                    },
+                    "tablet": {
+                        "corner": "bottom-right",
+                        "x": 12,
+                        "y": 16
+                    },
+                    "phone": {
+                        "corner": "bottom-right",
+                        "x": 12,
+                        "y": 16
+                    }
+                },
+                "size": "medium",
+                "shape": "pill",
+                "background": null,
+                "color": null,
+                "effect": "none",
+                "active": false,
+                "rules": {
+                    "devices": "all",
+                    "show_on": [],
+                    "hide_on": [],
+                    "audience": "all",
+                    "after_seconds": 0,
+                    "after_percent": 0,
+                    "hours": null,
+                    "starts_at": null,
+                    "ends_at": null
+                }
+            }
+        ],
+        "bars": [
+            {
+                "id": "notice",
+                "name": "Sale bar",
+                "texts": [
+                    {
+                        "id": "notice-text",
+                        "icon": null,
+                        "text": "Exam season sale: extra savings on books and kits",
+                        "url": "/offers"
+                    }
+                ],
+                "cta": null,
+                "coupon_code": null,
+                "countdown_to": null,
+                "position": "top",
+                "background": {
+                    "type": "gradient",
+                    "color": null,
+                    "from": null,
+                    "to": null,
+                    "angle": 90,
+                    "image": null,
+                    "overlay": null,
+                    "overlay_opacity": 0
+                },
+                "text_color": "#ffffff",
+                "change": "fade",
+                "seconds": 5,
+                "active": false,
+                "sticky": false,
+                "closable": true,
+                "every_days": 365,
+                "rules": {
+                    "devices": "all",
+                    "show_on": [],
+                    "hide_on": [],
+                    "audience": "all",
+                    "after_seconds": 0,
+                    "after_percent": 0,
+                    "hours": null,
+                    "starts_at": null,
+                    "ends_at": null
+                }
+            }
+        ],
+        "sticky": {
+            "header": {
+                "desktop": "always",
+                "tablet": "always",
+                "phone": "always"
+            },
+            "add_to_cart": "tablet_phone",
+            "tabs": {
+                "show": "tablet_phone",
+                "items": [
+                    {
+                        "id": "tab-home",
+                        "icon": "house",
+                        "label": "Home",
+                        "url": "/",
+                        "badge": null
+                    },
+                    {
+                        "id": "tab-categories",
+                        "icon": "layout-grid",
+                        "label": "Categories",
+                        "url": "/categories",
+                        "badge": null
+                    },
+                    {
+                        "id": "tab-offers",
+                        "icon": "badge-percent",
+                        "label": "Offers",
+                        "url": "/offers",
+                        "badge": null
+                    },
+                    {
+                        "id": "tab-track",
+                        "icon": "package",
+                        "label": "Track Order",
+                        "url": "/track-order",
+                        "badge": null
+                    },
+                    {
+                        "id": "tab-account",
+                        "icon": "user",
+                        "label": "Account",
+                        "url": "/account",
+                        "badge": null
+                    }
+                ]
+            }
+        }
+    },
+    "home": {
+        "sections": [
+            {
+                "id": "hero",
+                "type": "hero",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "slides": [
+                        {
+                            "id": "slide-welcome",
+                            "look": "student",
+                            "eyebrow": "Welcome to GIMT.Store",
+                            "title": "Books, E-books & Learning Essentials for Every Student",
+                            "highlight": "Every Student",
+                            "subtitle": "School • College • Competitive Exams • Skill Learning",
+                            "bullets": [
+                                "Fast Delivery Across India",
+                                "100% Genuine Products",
+                                "Easy Returns",
+                                "Dedicated Support"
+                            ],
+                            "badge": null,
+                            "icon": null,
+                            "cta": {
+                                "label": "Shop Now",
+                                "url": "/shop"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [
+                                {
+                                    "id": "welcome-chip-1",
+                                    "label": "Books",
+                                    "text": "All Subjects",
+                                    "url": "/category/books-textbooks",
+                                    "icon": "book-open",
+                                    "tint": "pink"
+                                },
+                                {
+                                    "id": "welcome-chip-2",
+                                    "label": "E-books",
+                                    "text": "PDF & Digital",
+                                    "url": "/ebooks",
+                                    "icon": "tablet",
+                                    "tint": "lilac"
+                                },
+                                {
+                                    "id": "welcome-chip-3",
+                                    "label": "Stationery",
+                                    "text": "School & College",
+                                    "url": "/category/school-college-stationery",
+                                    "icon": "pencil",
+                                    "tint": "mint"
+                                },
+                                {
+                                    "id": "welcome-chip-4",
+                                    "label": "Exam Prep",
+                                    "text": "UPSC, SSC, Banking...",
+                                    "url": "/exams",
+                                    "icon": "graduation-cap",
+                                    "tint": "blue"
+                                },
+                                {
+                                    "id": "welcome-chip-5",
+                                    "label": "STEM Kits",
+                                    "text": "Robotics & Science",
+                                    "url": "/category/stem-educational-kits",
+                                    "icon": "bot",
+                                    "tint": "peach"
+                                },
+                                {
+                                    "id": "welcome-chip-6",
+                                    "label": "Student Gear",
+                                    "text": "Bags, Bottles & More",
+                                    "url": "/category/student-essentials",
+                                    "icon": "backpack",
+                                    "tint": "violet"
+                                }
+                            ],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "slide-ebooks",
+                            "look": "ebooks",
+                            "eyebrow": "Digital Library",
+                            "title": "Study Anytime, Anywhere with E-books & Notes",
+                            "highlight": "Anytime, Anywhere",
+                            "subtitle": "PDF E-books • Study Notes • Practice Papers • Recorded Courses",
+                            "bullets": [
+                                "Download after payment",
+                                "Free sample pages",
+                                "Saved in your library",
+                                "No delivery charge"
+                            ],
+                            "badge": null,
+                            "icon": null,
+                            "cta": {
+                                "label": "Browse E-books",
+                                "url": "/ebooks"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [
+                                {
+                                    "id": "ebooks-chip-1",
+                                    "label": "PDF E-books",
+                                    "text": "Read on Any Device",
+                                    "url": "/category/ebooks-digital-learning/pdf-ebooks",
+                                    "icon": "tablet",
+                                    "tint": "lilac"
+                                },
+                                {
+                                    "id": "ebooks-chip-2",
+                                    "label": "Notes & Guides",
+                                    "text": "Quick Revision",
+                                    "url": "/category/ebooks-digital-learning/digital-notes-guides",
+                                    "icon": "notebook-pen",
+                                    "tint": "mint"
+                                },
+                                {
+                                    "id": "ebooks-chip-3",
+                                    "label": "Practice Papers",
+                                    "text": "Solve & Check",
+                                    "url": "/category/ebooks-digital-learning/practice-papers",
+                                    "icon": "clipboard-check",
+                                    "tint": "pink"
+                                },
+                                {
+                                    "id": "ebooks-chip-4",
+                                    "label": "Exam E-books",
+                                    "text": "UPSC, SSC, Banking...",
+                                    "url": "/category/ebooks-digital-learning/competitive-exam-ebooks",
+                                    "icon": "trophy",
+                                    "tint": "blue"
+                                },
+                                {
+                                    "id": "ebooks-chip-5",
+                                    "label": "Recorded Courses",
+                                    "text": "Learn at Your Pace",
+                                    "url": "/category/ebooks-digital-learning/recorded-courses",
+                                    "icon": "monitor-play",
+                                    "tint": "peach"
+                                },
+                                {
+                                    "id": "ebooks-chip-6",
+                                    "label": "Premium Resources",
+                                    "text": "For Serious Study",
+                                    "url": "/category/ebooks-digital-learning/premium-study-resources",
+                                    "icon": "sparkles",
+                                    "tint": "violet"
+                                }
+                            ],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "slide-exams",
+                            "look": "exam",
+                            "eyebrow": "Exam Preparation Zone",
+                            "title": "Prepare for Your Dream Exam with the Right Books",
+                            "highlight": "Dream Exam",
+                            "subtitle": "UPSC • SSC • Banking • Railway • Teaching • Defence",
+                            "bullets": [
+                                "Complete guides",
+                                "Practice sets",
+                                "Mock tests",
+                                "Notes and e-books"
+                            ],
+                            "badge": null,
+                            "icon": null,
+                            "cta": {
+                                "label": "Shop Exam Books",
+                                "url": "/exams"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [
+                                {
+                                    "id": "exams-chip-1",
+                                    "label": "UPSC",
+                                    "text": "Civil Services",
+                                    "url": "/exam/upsc",
+                                    "icon": "trophy",
+                                    "tint": "blue"
+                                },
+                                {
+                                    "id": "exams-chip-2",
+                                    "label": "SSC",
+                                    "text": "CGL, CHSL, MTS",
+                                    "url": "/exam/ssc",
+                                    "icon": "layers",
+                                    "tint": "pink"
+                                },
+                                {
+                                    "id": "exams-chip-3",
+                                    "label": "Banking",
+                                    "text": "PO, Clerk, RBI",
+                                    "url": "/exam/banking",
+                                    "icon": "landmark",
+                                    "tint": "lilac"
+                                },
+                                {
+                                    "id": "exams-chip-4",
+                                    "label": "Railway",
+                                    "text": "NTPC & Group D",
+                                    "url": "/exam/railway",
+                                    "icon": "train-front",
+                                    "tint": "peach"
+                                },
+                                {
+                                    "id": "exams-chip-5",
+                                    "label": "Teaching",
+                                    "text": "CTET, TET, KVS",
+                                    "url": "/exam/teaching",
+                                    "icon": "graduation-cap",
+                                    "tint": "mint"
+                                },
+                                {
+                                    "id": "exams-chip-6",
+                                    "label": "Defence",
+                                    "text": "NDA, CDS, Agniveer",
+                                    "url": "/exam/defence",
+                                    "icon": "shield",
+                                    "tint": "violet"
+                                }
+                            ],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "slide-school",
+                            "look": "school",
+                            "eyebrow": "Back to School",
+                            "title": "Everything on the School List, in One Order",
+                            "highlight": "One Order",
+                            "subtitle": "Textbooks • Notebooks • Bags • Bottles • Geometry Boxes",
+                            "bullets": [
+                                "Class-wise books",
+                                "Value packs",
+                                "Student kits",
+                                "Easy Returns"
+                            ],
+                            "badge": null,
+                            "icon": null,
+                            "cta": {
+                                "label": "Shop the Collection",
+                                "url": "/collection/back-to-school"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [
+                                {
+                                    "id": "school-chip-1",
+                                    "label": "School Bags",
+                                    "text": "Backpacks & More",
+                                    "url": "/category/student-essentials/school-bags-backpacks",
+                                    "icon": "backpack",
+                                    "tint": "blue"
+                                },
+                                {
+                                    "id": "school-chip-2",
+                                    "label": "Notebooks",
+                                    "text": "Registers & Pads",
+                                    "url": "/category/school-college-stationery/notebooks-registers",
+                                    "icon": "notebook",
+                                    "tint": "pink"
+                                },
+                                {
+                                    "id": "school-chip-3",
+                                    "label": "Geometry Boxes",
+                                    "text": "Compass & Scales",
+                                    "url": "/category/school-college-stationery/geometry-boxes",
+                                    "icon": "compass",
+                                    "tint": "mint"
+                                },
+                                {
+                                    "id": "school-chip-4",
+                                    "label": "Water Bottles",
+                                    "text": "Steel & BPA-free",
+                                    "url": "/category/student-essentials/water-bottles",
+                                    "icon": "glass-water",
+                                    "tint": "lilac"
+                                },
+                                {
+                                    "id": "school-chip-5",
+                                    "label": "Lunch Boxes",
+                                    "text": "Leak-proof Sets",
+                                    "url": "/category/student-essentials/lunch-boxes",
+                                    "icon": "utensils-crossed",
+                                    "tint": "peach"
+                                },
+                                {
+                                    "id": "school-chip-6",
+                                    "label": "Pencil Pouches",
+                                    "text": "Neat & Handy",
+                                    "url": "/category/student-essentials/pencil-pouches",
+                                    "icon": "pencil-ruler",
+                                    "tint": "violet"
+                                }
+                            ],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        }
+                    ],
+                    "autoplay_seconds": 6.5,
+                    "transition": "slide",
+                    "show_arrows": true,
+                    "show_dots": true,
+                    "float_chips": false,
+                    "height": "designed"
+                }
+            },
+            {
+                "id": "category-strip",
+                "type": "category_strip",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "tiles": [
+                        {
+                            "id": "tile-school-books",
+                            "label": "School Books",
+                            "text": "(Class 1–12)",
+                            "url": "/category/books-textbooks/school-books",
+                            "image": "/images/strip/school-books.webp",
+                            "icon": null,
+                            "tint": "#eff2fc"
+                        },
+                        {
+                            "id": "tile-college-books",
+                            "label": "College Books",
+                            "text": "UG & PG",
+                            "url": "/category/books-textbooks/college-university-books",
+                            "image": "/images/strip/college-books.webp",
+                            "icon": null,
+                            "tint": "#eeeffb"
+                        },
+                        {
+                            "id": "tile-competitive",
+                            "label": "Competitive",
+                            "text": "Exams",
+                            "url": "/category/books-textbooks/competitive-exam-books",
+                            "image": "/images/strip/competitive.webp",
+                            "icon": null,
+                            "tint": "#f6e8fb"
+                        },
+                        {
+                            "id": "tile-ebooks",
+                            "label": "E-books",
+                            "text": "Digital Reading",
+                            "url": "/ebooks",
+                            "image": "/images/strip/ebooks.webp",
+                            "icon": null,
+                            "tint": "#f7eefc"
+                        },
+                        {
+                            "id": "tile-stationery",
+                            "label": "Stationery",
+                            "text": "Daily Essentials",
+                            "url": "/category/school-college-stationery",
+                            "image": "/images/strip/stationery.webp",
+                            "icon": null,
+                            "tint": "#fbf2ef"
+                        },
+                        {
+                            "id": "tile-art-craft",
+                            "label": "Art & Craft",
+                            "text": "Creative Supplies",
+                            "url": "/category/art-craft-supplies",
+                            "image": "/images/strip/art-craft.webp",
+                            "icon": null,
+                            "tint": "#e9f5fc"
+                        },
+                        {
+                            "id": "tile-student-essentials",
+                            "label": "Student",
+                            "text": "Essentials",
+                            "url": "/category/student-essentials",
+                            "image": "/images/strip/student-essentials.webp",
+                            "icon": null,
+                            "tint": "#f1ecfc"
+                        },
+                        {
+                            "id": "tile-stem",
+                            "label": "STEM & Kits",
+                            "text": "Learn by Doing",
+                            "url": "/category/stem-educational-kits",
+                            "image": "/images/strip/stem.webp",
+                            "icon": null,
+                            "tint": "#fef4ec"
+                        },
+                        {
+                            "id": "tile-electronics",
+                            "label": "Electronics",
+                            "text": "Learning Tools",
+                            "url": "/category/educational-electronics",
+                            "image": "/images/strip/electronics.webp",
+                            "icon": null,
+                            "tint": "#e8f4fd"
+                        },
+                        {
+                            "id": "tile-office",
+                            "label": "Office Supplies",
+                            "text": "Institutional",
+                            "url": "/category/office-institutional-supplies",
+                            "image": "/images/strip/office.webp",
+                            "icon": null,
+                            "tint": "#eef2f5"
+                        }
+                    ],
+                    "shape": "card"
+                }
+            },
+            {
+                "id": "promo-cards",
+                "type": "promo_cards",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "banners": [
+                        {
+                            "id": "promo-exams",
+                            "look": "exam",
+                            "eyebrow": null,
+                            "title": "Exam Preparation Zone",
+                            "highlight": null,
+                            "subtitle": "UPSC | SSC | Banking | Railway State Exams & More",
+                            "bullets": [],
+                            "badge": null,
+                            "icon": "/images/icons/trophy.webp",
+                            "cta": {
+                                "label": "Explore Books",
+                                "url": "/exams"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "promo-ebooks",
+                            "look": "ebooks",
+                            "eyebrow": null,
+                            "title": "E-books Collection",
+                            "highlight": null,
+                            "subtitle": "Study Anytime, Anywhere Download & Start Learning",
+                            "bullets": [],
+                            "badge": null,
+                            "icon": "/images/icons/ebook.webp",
+                            "cta": {
+                                "label": "Browse E-books",
+                                "url": "/ebooks"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "promo-school",
+                            "look": "school",
+                            "eyebrow": null,
+                            "title": "Back to School",
+                            "highlight": null,
+                            "subtitle": "Books, Stationery & More at Special Prices",
+                            "bullets": [],
+                            "badge": null,
+                            "icon": "/images/icons/backpack.webp",
+                            "cta": {
+                                "label": "Shop Now",
+                                "url": "/collection/back-to-school"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "promo-bulk",
+                            "look": "institution",
+                            "eyebrow": null,
+                            "title": "Bulk Order for Schools & Colleges",
+                            "highlight": null,
+                            "subtitle": "Special Pricing | Customized Kits Institutional Support",
+                            "bullets": [],
+                            "badge": null,
+                            "icon": "/images/icons/bank.webp",
+                            "cta": {
+                                "label": "Request Quote",
+                                "url": "/bulk-order"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        }
+                    ],
+                    "columns": 4
+                }
+            },
+            {
+                "id": "books-by-exam",
+                "type": "books_by_exam",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Books by Exam",
+                    "subtitle": null,
+                    "icon": "/images/icons/target.webp",
+                    "limit": 10,
+                    "view_all": {
+                        "label": "View All Exams",
+                        "url": "/exams"
+                    }
+                }
+            },
+            {
+                "id": "bestsellers",
+                "type": "bestsellers",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Bestselling Books",
+                    "subtitle": null,
+                    "icon": "/images/icons/fire.webp",
+                    "tabs": [
+                        {
+                            "id": "tab-all",
+                            "label": "All",
+                            "source": {
+                                "type": "category",
+                                "slug": "books-textbooks",
+                                "ids": [],
+                                "sort": "default",
+                                "limit": 12
+                            }
+                        },
+                        {
+                            "id": "tab-exams",
+                            "label": "Competitive Exams",
+                            "source": {
+                                "type": "category",
+                                "slug": "competitive-exam-books",
+                                "ids": [],
+                                "sort": "default",
+                                "limit": 12
+                            }
+                        },
+                        {
+                            "id": "tab-school",
+                            "label": "School Books",
+                            "source": {
+                                "type": "category",
+                                "slug": "school-books",
+                                "ids": [],
+                                "sort": "default",
+                                "limit": 12
+                            }
+                        },
+                        {
+                            "id": "tab-college",
+                            "label": "College Books",
+                            "source": {
+                                "type": "category",
+                                "slug": "college-university-books",
+                                "ids": [],
+                                "sort": "default",
+                                "limit": 12
+                            }
+                        },
+                        {
+                            "id": "tab-reference",
+                            "label": "Reference",
+                            "source": {
+                                "type": "category",
+                                "slug": "reference-subject-books",
+                                "ids": [],
+                                "sort": "default",
+                                "limit": 12
+                            }
+                        }
+                    ],
+                    "show_deal": true,
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/collection/best-sellers"
+                    }
+                }
+            },
+            {
+                "id": "shop-by-category",
+                "type": "shop_by_category",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "gradient",
+                        "color": null,
+                        "from": null,
+                        "to": "#ffffff",
+                        "angle": 180,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Shop by Category",
+                    "subtitle": "Explore a wide range of educational products for every learner",
+                    "icon": "book-open",
+                    "source": "catalog",
+                    "tiles": []
+                }
+            },
+            {
+                "id": "shop-by-goal",
+                "type": "shop_by_goal",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Shop by Class, Course or Exam",
+                    "subtitle": "Go straight to the books and supplies you need",
+                    "icon": null,
+                    "show_classes": true,
+                    "show_courses": true,
+                    "show_exams": true
+                }
+            },
+            {
+                "id": "exam-banner",
+                "type": "exam_banner",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "banner": {
+                        "id": "exam-banner-1",
+                        "look": "exam",
+                        "eyebrow": null,
+                        "title": "Prepare for Your Dream Exam",
+                        "highlight": "Dream Exam",
+                        "subtitle": "UPSC | SSC | Banking | Railway | Teaching | Defense & More",
+                        "bullets": [
+                            "Best Exam Books",
+                            "Expert Recommended",
+                            "Practice Sets & Mock Tests",
+                            "Updated Edition"
+                        ],
+                        "badge": null,
+                        "icon": null,
+                        "cta": {
+                            "label": "Shop Exam Books",
+                            "url": "/collection/exam-preparation"
+                        },
+                        "cta2": null,
+                        "image": null,
+                        "side_image": null,
+                        "chips": [],
+                        "background": null,
+                        "title_color": null,
+                        "text_color": null,
+                        "highlight_color": null,
+                        "hidden": false,
+                        "starts_at": null,
+                        "ends_at": null
+                    }
+                }
+            },
+            {
+                "id": "exam-prep",
+                "type": "products",
+                "name": "Exam preparation",
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "color",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Competitive Exam Preparation",
+                    "subtitle": "Guides, practice sets and e-books for your next exam",
+                    "icon": "/images/icons/trophy.webp",
+                    "source": {
+                        "type": "collection",
+                        "slug": "exam-preparation",
+                        "ids": [],
+                        "sort": "default",
+                        "limit": 12
+                    },
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/collection/exam-preparation"
+                    },
+                    "layout": "rail",
+                    "columns": 6,
+                    "autoplay": false
+                }
+            },
+            {
+                "id": "trio-banners",
+                "type": "trio_banners",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "banners": [
+                        {
+                            "id": "trio-ebooks",
+                            "look": "ebooks",
+                            "eyebrow": null,
+                            "title": "E-books Collection",
+                            "highlight": null,
+                            "subtitle": "Study Anytime, Anywhere",
+                            "bullets": [
+                                "PDF E-books",
+                                "Study Notes",
+                                "Practice Papers"
+                            ],
+                            "badge": null,
+                            "icon": null,
+                            "cta": {
+                                "label": "Explore E-books",
+                                "url": "/ebooks"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "trio-school",
+                            "look": "school",
+                            "eyebrow": null,
+                            "title": "Back to School",
+                            "highlight": null,
+                            "subtitle": "All Learning Essentials for a New Academic Year",
+                            "bullets": [],
+                            "badge": "Up to 40% OFF",
+                            "icon": null,
+                            "cta": {
+                                "label": "Shop Now",
+                                "url": "/collection/back-to-school"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        },
+                        {
+                            "id": "trio-stem",
+                            "look": "stem",
+                            "eyebrow": null,
+                            "title": "STEM & Innovation Kits",
+                            "highlight": null,
+                            "subtitle": null,
+                            "bullets": [
+                                "Robotics Kits",
+                                "Science Experiment Kits",
+                                "Coding & DIY Kits"
+                            ],
+                            "badge": null,
+                            "icon": null,
+                            "cta": {
+                                "label": "Explore Kits",
+                                "url": "/category/stem-educational-kits"
+                            },
+                            "cta2": null,
+                            "image": null,
+                            "side_image": null,
+                            "chips": [],
+                            "background": null,
+                            "title_color": null,
+                            "text_color": null,
+                            "highlight_color": null,
+                            "hidden": false,
+                            "starts_at": null,
+                            "ends_at": null
+                        }
+                    ],
+                    "columns": 3
+                }
+            },
+            {
+                "id": "stationery",
+                "type": "products",
+                "name": "Stationery",
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Stationery Essentials",
+                    "subtitle": "Notebooks, pens and everything for the desk",
+                    "icon": "/images/icons/backpack.webp",
+                    "source": {
+                        "type": "category",
+                        "slug": "school-college-stationery",
+                        "ids": [],
+                        "sort": "default",
+                        "limit": 12
+                    },
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/category/school-college-stationery"
+                    },
+                    "layout": "rail",
+                    "columns": 6,
+                    "autoplay": false
+                }
+            },
+            {
+                "id": "ebooks",
+                "type": "products",
+                "name": "E-books",
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "color",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Digital E-books Collection",
+                    "subtitle": "Download after payment and start studying today",
+                    "icon": "/images/icons/ebook.webp",
+                    "source": {
+                        "type": "category",
+                        "slug": "ebooks-digital-learning",
+                        "ids": [],
+                        "sort": "default",
+                        "limit": 12
+                    },
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/ebooks"
+                    },
+                    "layout": "rail",
+                    "columns": 6,
+                    "autoplay": false
+                }
+            },
+            {
+                "id": "trending",
+                "type": "products",
+                "name": "Trending products",
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Trending Educational Products",
+                    "subtitle": "What students are choosing right now",
+                    "icon": "/images/icons/fire.webp",
+                    "source": {
+                        "type": "collection",
+                        "slug": "trending-products",
+                        "ids": [],
+                        "sort": "default",
+                        "limit": 12
+                    },
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/collection/trending-products"
+                    },
+                    "layout": "rail",
+                    "columns": 6,
+                    "autoplay": false
+                }
+            },
+            {
+                "id": "combos",
+                "type": "products",
+                "name": "Combo kits",
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "color",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Student Combo Kits",
+                    "subtitle": "Ready bundles that cost less than the parts",
+                    "icon": "/images/icons/backpack.webp",
+                    "source": {
+                        "type": "collection",
+                        "slug": "combo-packs",
+                        "ids": [],
+                        "sort": "default",
+                        "limit": 12
+                    },
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/collection/combo-packs"
+                    },
+                    "layout": "rail",
+                    "columns": 6,
+                    "autoplay": false
+                }
+            },
+            {
+                "id": "brands",
+                "type": "brands",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Top Brands & Publishers",
+                    "subtitle": null,
+                    "icon": null,
+                    "limit": 12,
+                    "style": "card"
+                }
+            },
+            {
+                "id": "offers",
+                "type": "offers",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Special Offers",
+                    "subtitle": "Copy a code and use it in the cart",
+                    "icon": "/images/icons/bolt.webp",
+                    "limit": 6,
+                    "view_all": {
+                        "label": "View All",
+                        "url": "/offers"
+                    }
+                }
+            },
+            {
+                "id": "recently-viewed",
+                "type": "recently_viewed",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "Recently Viewed Products",
+                    "subtitle": null,
+                    "icon": null
+                }
+            },
+            {
+                "id": "reviews",
+                "type": "reviews",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "title": "What Our Customers Say",
+                    "subtitle": null,
+                    "icon": null,
+                    "limit": 6,
+                    "layout": "rail"
+                }
+            },
+            {
+                "id": "trust-bar",
+                "type": "trust_bar",
+                "name": null,
+                "hidden": false,
+                "devices": "all",
+                "starts_at": null,
+                "ends_at": null,
+                "style": {
+                    "background": {
+                        "type": "none",
+                        "color": null,
+                        "from": null,
+                        "to": null,
+                        "angle": 90,
+                        "image": null,
+                        "overlay": null,
+                        "overlay_opacity": 0
+                    },
+                    "heading_color": null,
+                    "text_color": null,
+                    "padding_top": null,
+                    "padding_bottom": null,
+                    "margin_top": null,
+                    "width": "contained",
+                    "align": null,
+                    "heading_scale": 100,
+                    "entrance": null,
+                    "tablet": null,
+                    "phone": null
+                },
+                "settings": {
+                    "items": [
+                        {
+                            "id": "trust-1",
+                            "icon": "truck",
+                            "title": "PAN India Delivery",
+                            "text": "To 29,000+ Pin Codes"
+                        },
+                        {
+                            "id": "trust-2",
+                            "icon": "shield-check",
+                            "title": "100% Genuine Products",
+                            "text": "Original & Latest Editions"
+                        },
+                        {
+                            "id": "trust-3",
+                            "icon": "refresh-cw",
+                            "title": "Easy Returns",
+                            "text": "Hassle-free & Quick"
+                        },
+                        {
+                            "id": "trust-4",
+                            "icon": "headset",
+                            "title": "Dedicated Support",
+                            "text": "Get Help When You Need It"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "offers": {
+        "title": "Offers and deals",
+        "subtitle": "Copy a coupon and use it in your cart, or catch a deal before its time runs out.",
+        "banners": [
+            {
+                "id": "offer-discount-store",
+                "look": "school",
+                "eyebrow": null,
+                "title": "Save 30% or More on Study Essentials",
+                "highlight": "30% or More",
+                "subtitle": "Books, e-books, kits and student gear at their lowest prices",
+                "bullets": [],
+                "badge": null,
+                "icon": "/images/icons/backpack.webp",
+                "cta": {
+                    "label": "Shop the Discount Store",
+                    "url": "/collection/discount-store"
+                },
+                "cta2": null,
+                "image": null,
+                "side_image": null,
+                "chips": [],
+                "background": null,
+                "title_color": null,
+                "text_color": null,
+                "highlight_color": null,
+                "hidden": false,
+                "starts_at": null,
+                "ends_at": null
+            },
+            {
+                "id": "offer-combo-packs",
+                "look": "exam",
+                "eyebrow": null,
+                "title": "Buy the Set, Pay Less than the Parts",
+                "highlight": "Pay Less",
+                "subtitle": "Exam combos, stationery kits, art bundles and hostel packs",
+                "bullets": [],
+                "badge": null,
+                "icon": "/images/icons/trophy.webp",
+                "cta": {
+                    "label": "See All Combos",
+                    "url": "/collection/combo-packs"
+                },
+                "cta2": null,
+                "image": null,
+                "side_image": null,
+                "chips": [],
+                "background": null,
+                "title_color": null,
+                "text_color": null,
+                "highlight_color": null,
+                "hidden": false,
+                "starts_at": null,
+                "ends_at": null
+            }
+        ]
+    },
+    "pages": [],
+    "popups": [],
+    "css": {
+        "all": "",
+        "desktop": "",
+        "tablet": "",
+        "phone": ""
+    }
+}

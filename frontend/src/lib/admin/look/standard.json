@@ -1,0 +1,32 @@
+{
+  "brand": "#6d28d9",
+  "accent": "#9021f7",
+  "page": "#f6f4fe",
+  "sidebar": { "style": "gradient", "from": "#24074c", "to": "#1e0d5b", "text": "#ffffff", "image": null, "width": "designed", "show_card": true },
+  "topbar": "white",
+  "card": { "radius": 16, "shadow": "soft", "border": true },
+  "button": { "style": "gradient", "radius": 10 },
+  "fonts": { "heading": "noto-sans", "body": "noto-sans", "scale": 100 },
+  "density": "designed",
+  "charts": ["#8b1df0", "#1b86f8", "#14b84e", "#ffa412", "#d45cf6", "#14c5d6", "#f2596f", "#c9cee3"],
+  "motion": true,
+  "logo": null,
+  "login": {
+    "title": "GIMT.Store",
+    "text": "Orders, stock, books, offers and reports of the store in one place.",
+    "image": null,
+    "background": { "type": "gradient", "color": null, "from": null, "to": null, "angle": 160, "image": null, "overlay": null, "overlay_opacity": 0 }
+  },
+  "dashboard": [
+    { "key": "todo", "show": true, "width": "full" },
+    { "key": "numbers", "show": true, "width": "full" },
+    { "key": "sales", "show": true, "width": "third" },
+    { "key": "categories", "show": true, "width": "third" },
+    { "key": "actions", "show": true, "width": "third" },
+    { "key": "orders", "show": true, "width": "two_thirds" },
+    { "key": "best_sellers", "show": true, "width": "third" },
+    { "key": "traffic", "show": false, "width": "two_thirds" },
+    { "key": "seo", "show": false, "width": "third" },
+    { "key": "inventory", "show": false, "width": "third" }
+  ]
+}

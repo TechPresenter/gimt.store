@@ -1,0 +1,34 @@
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+  /* On paper only the invoice and the boxes around it remain. */
+  body:has(.invoice-sheet) :not(:has(.invoice-sheet), .invoice-sheet, .invoice-sheet *) {
+    display: none !important;
+  }
+  :has(.invoice-sheet) {
+    display: block !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+  }
+  .invoice-sheet {
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    font-size: 9.5pt;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .invoice-sheet tr,
+  .invoice-sheet .keep-together {
+    break-inside: avoid;
+  }
+}

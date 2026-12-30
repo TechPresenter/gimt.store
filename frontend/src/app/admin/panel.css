@@ -1,0 +1,101 @@
+/*
+ * Colours that only the admin panel has, next to the tokens of the shop in globals.css. The values here are the original
+ * design; lib/admin/look/css.ts writes those of another look.
+ */
+@theme {
+  /* Behind the cards, border of cards, border of controls, head of tables, track of bars: cool greys, whatever the main colour. */
+  --color-panel: #f6f4fe;
+  --color-panel-line: #e3e5f0;
+  --color-edge: #d8dbe8;
+  --color-head: #f4f5fb;
+  --color-track: #e8eaf4;
+  --color-line: #e8eaf3;
+  --color-soft: #f4f6fb;
+
+  /* Icons of cards, links in the same colour. */
+  --color-accent: #9021f7;
+  --color-accent-ink: #7a12e0;
+  /* Bar at the top in the main colour. */
+  --color-active: #9021f7;
+  --color-active-to: #6d1fdb;
+  --color-on-active: #ffffff;
+
+  /* States and groups the shop does not know. */
+  --color-orange-soft: #ffeedb;
+  --color-orange-ink: #b4470b;
+  --color-teal-soft: #d5f3f6;
+  --color-teal-ink: #0e6d79;
+
+  --color-bar-ink: #0b0b2b;
+  --color-bar-hover: #f0f2fa;
+  --color-bar-line: #e3e5f0;
+  --color-bar-edge: #e3e5f0;
+
+  /* The menu: ground of its tips, words, lines, dots, and the open entry with its words. */
+  --color-side: #1d094a;
+  --color-side-ink: #ffffff;
+  --color-side-line: #ffffff2e;
+  --color-side-dot: #c05cff;
+  --color-side-on: #ffffff26;
+  --color-side-on-ink: #ffffff;
+
+  --radius-panel: 1rem;
+}
+
+@layer base {
+  :root {
+    --bar-ground: color-mix(in srgb, var(--color-surface) 88%, transparent);
+    --side-ground: linear-gradient(180deg, #24074c, #1d094a 45%, #1e0d5b);
+    --side-width: 232px;
+    --topbar: calc(var(--spacing) * 16 + 1px);
+    --login-ground: linear-gradient(160deg, #24074c, #1d094a 45%, #2a1283);
+
+    /* Charts, in the order of the dashboard design; the last one is for "Others". */
+    --chart-1: #8b1df0;
+    --chart-2: #1b86f8;
+    --chart-3: #14b84e;
+    --chart-4: #ffa412;
+    --chart-5: #d45cf6;
+    --chart-6: #14c5d6;
+    --chart-7: #f2596f;
+    --chart-8: #c9cee3;
+  }
+}
+
+/* Tighter or wider: Tailwind measures every size and distance in this unit. Phones keep the room that fingers need. */
+@media (width >= 64rem) {
+  :root[data-density='compact'] {
+    --spacing: 0.225rem;
+  }
+  :root[data-density='roomy'] {
+    --spacing: 0.275rem;
+  }
+}
+
+/* Tiles with the most important numbers. White words are readable on both ends of every colour. */
+.stat-tiles > * {
+  --from: #7c3aed;
+  --to: #4c1d95;
+}
+.stat-tiles > :nth-child(5n + 2) {
+  --from: #1a72d8;
+  --to: #0b4a9e;
+}
+.stat-tiles > :nth-child(5n + 3) {
+  --from: #c2600c;
+  --to: #9a3f04;
+}
+.stat-tiles > :nth-child(5n + 4) {
+  --from: #12845a;
+  --to: #075e3e;
+}
+.stat-tiles > :nth-child(5n + 5) {
+  --from: #d02a80;
+  --to: #a00d5a;
+}
+
+/* The menu scrolls between its head and the card at the bottom. */
+.side-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--color-side-ink) 30%, transparent) transparent;
+}
