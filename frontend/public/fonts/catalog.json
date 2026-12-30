@@ -1,0 +1,1294 @@
+[
+ {
+  "slug": "noto-sans",
+  "name": "Noto Sans",
+  "category": "sans",
+  "note": "The font of the original design. Clear in English and Hindi.",
+  "variable": true,
+  "pairs": [
+   "noto-sans",
+   "mukta",
+   "inter"
+  ],
+  "files": [
+   {
+    "file": "/fonts/noto-sans/devanagari.woff2",
+    "subset": "devanagari",
+    "weight": "100 900",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/noto-sans/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/noto-sans/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "106.33%",
+   "ascent": "100.54%",
+   "descent": "27.56%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "inter",
+  "name": "Inter",
+  "category": "sans",
+  "note": "Neutral and very readable at small sizes.",
+  "variable": true,
+  "pairs": [
+   "inter",
+   "source-sans-3",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/inter/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/inter/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "107.12%",
+   "ascent": "90.44%",
+   "descent": "22.52%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "poppins",
+  "name": "Poppins",
+  "category": "sans",
+  "note": "Round and friendly, with matching Hindi letters.",
+  "variable": false,
+  "pairs": [
+   "poppins",
+   "inter",
+   "hind"
+  ],
+  "files": [
+   {
+    "file": "/fonts/poppins/devanagari-400.woff2",
+    "subset": "devanagari",
+    "weight": "400",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/poppins/latin-ext-400.woff2",
+    "subset": "latin-ext",
+    "weight": "400",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/poppins/latin-400.woff2",
+    "subset": "latin",
+    "weight": "400",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/poppins/devanagari-500.woff2",
+    "subset": "devanagari",
+    "weight": "500",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/poppins/latin-ext-500.woff2",
+    "subset": "latin-ext",
+    "weight": "500",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/poppins/latin-500.woff2",
+    "subset": "latin",
+    "weight": "500",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/poppins/devanagari-600.woff2",
+    "subset": "devanagari",
+    "weight": "600",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/poppins/latin-ext-600.woff2",
+    "subset": "latin-ext",
+    "weight": "600",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/poppins/latin-600.woff2",
+    "subset": "latin",
+    "weight": "600",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/poppins/devanagari-700.woff2",
+    "subset": "devanagari",
+    "weight": "700",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/poppins/latin-ext-700.woff2",
+    "subset": "latin-ext",
+    "weight": "700",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/poppins/latin-700.woff2",
+    "subset": "latin",
+    "weight": "700",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/poppins/devanagari-800.woff2",
+    "subset": "devanagari",
+    "weight": "800",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/poppins/latin-ext-800.woff2",
+    "subset": "latin-ext",
+    "weight": "800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/poppins/latin-800.woff2",
+    "subset": "latin",
+    "weight": "800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "112.16%",
+   "ascent": "93.62%",
+   "descent": "31.21%",
+   "line_gap": "8.92%"
+  }
+ },
+ {
+  "slug": "plus-jakarta-sans",
+  "name": "Plus Jakarta Sans",
+  "category": "sans",
+  "note": "Modern and open, good for a premium look.",
+  "variable": true,
+  "pairs": [
+   "plus-jakarta-sans",
+   "inter",
+   "dm-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/plus-jakarta-sans/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "200 800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/plus-jakarta-sans/latin.woff2",
+    "subset": "latin",
+    "weight": "200 800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   200,
+   800
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "104.98%",
+   "ascent": "98.88%",
+   "descent": "21.15%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "dm-sans",
+  "name": "DM Sans",
+  "category": "sans",
+  "note": "Simple geometric shapes, calm in long texts.",
+  "variable": true,
+  "pairs": [
+   "dm-sans",
+   "inter",
+   "source-sans-3"
+  ],
+  "files": [
+   {
+    "file": "/fonts/dm-sans/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 1000",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/dm-sans/latin.woff2",
+    "subset": "latin",
+    "weight": "100 1000",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   1000
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "104.53%",
+   "ascent": "94.9%",
+   "descent": "29.66%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "manrope",
+  "name": "Manrope",
+  "category": "sans",
+  "note": "Technical yet warm. Numbers and prices look great.",
+  "variable": true,
+  "pairs": [
+   "manrope",
+   "inter",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/manrope/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "200 800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/manrope/latin.woff2",
+    "subset": "latin",
+    "weight": "200 800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   200,
+   800
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "103.19%",
+   "ascent": "103.31%",
+   "descent": "29.07%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "outfit",
+  "name": "Outfit",
+  "category": "sans",
+  "note": "Clean and geometric, strong in large headings.",
+  "variable": true,
+  "pairs": [
+   "inter",
+   "dm-sans",
+   "figtree"
+  ],
+  "files": [
+   {
+    "file": "/fonts/outfit/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/outfit/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "99.82%",
+   "ascent": "100.18%",
+   "descent": "26.05%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "figtree",
+  "name": "Figtree",
+  "category": "sans",
+  "note": "Light-hearted and clear, close to handwriting in its curves.",
+  "variable": true,
+  "pairs": [
+   "figtree",
+   "noto-sans",
+   "inter"
+  ],
+  "files": [
+   {
+    "file": "/fonts/figtree/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "300 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/figtree/latin.woff2",
+    "subset": "latin",
+    "weight": "300 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   300,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "100.72%",
+   "ascent": "94.32%",
+   "descent": "24.82%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "urbanist",
+  "name": "Urbanist",
+  "category": "sans",
+  "note": "Elegant and slim, suits a minimal shop.",
+  "variable": true,
+  "pairs": [
+   "urbanist",
+   "inter",
+   "open-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/urbanist/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/urbanist/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "99.04%",
+   "ascent": "95.93%",
+   "descent": "25.24%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "montserrat",
+  "name": "Montserrat",
+  "category": "sans",
+  "note": "Wide and confident, a classic for headings.",
+  "variable": true,
+  "pairs": [
+   "open-sans",
+   "source-sans-3",
+   "inter"
+  ],
+  "files": [
+   {
+    "file": "/fonts/montserrat/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/montserrat/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "112.83%",
+   "ascent": "85.79%",
+   "descent": "22.25%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "nunito",
+  "name": "Nunito",
+  "category": "sans",
+  "note": "Soft round ends, friendly for school products.",
+  "variable": true,
+  "pairs": [
+   "nunito",
+   "open-sans",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/nunito/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "200 1000",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/nunito/latin.woff2",
+    "subset": "latin",
+    "weight": "200 1000",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   200,
+   1000
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "101.39%",
+   "ascent": "99.71%",
+   "descent": "34.82%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "open-sans",
+  "name": "Open Sans",
+  "category": "sans",
+  "note": "Neutral and proven for body text.",
+  "variable": true,
+  "pairs": [
+   "open-sans",
+   "noto-sans",
+   "source-sans-3"
+  ],
+  "files": [
+   {
+    "file": "/fonts/open-sans/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "300 800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/open-sans/latin.woff2",
+    "subset": "latin",
+    "weight": "300 800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   300,
+   800
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "105.15%",
+   "ascent": "101.65%",
+   "descent": "27.86%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "roboto",
+  "name": "Roboto",
+  "category": "sans",
+  "note": "Familiar from Android phones.",
+  "variable": true,
+  "pairs": [
+   "roboto",
+   "open-sans",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/roboto/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/roboto/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "99.78%",
+   "ascent": "92.98%",
+   "descent": "24.47%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "source-sans-3",
+  "name": "Source Sans 3",
+  "category": "sans",
+  "note": "Slim and professional, fits a lot of text.",
+  "variable": true,
+  "pairs": [
+   "source-sans-3",
+   "noto-sans",
+   "open-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/source-sans-3/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "200 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/source-sans-3/latin.woff2",
+    "subset": "latin",
+    "weight": "200 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   200,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "93.76%",
+   "ascent": "109.21%",
+   "descent": "42.66%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "lexend",
+  "name": "Lexend",
+  "category": "sans",
+  "note": "Designed to make reading easier for learners.",
+  "variable": true,
+  "pairs": [
+   "lexend",
+   "inter",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/lexend/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/lexend/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "109.91%",
+   "ascent": "90.98%",
+   "descent": "22.74%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "work-sans",
+  "name": "Work Sans",
+  "category": "sans",
+  "note": "Calm and businesslike, easy on the eyes.",
+  "variable": true,
+  "pairs": [
+   "work-sans",
+   "source-sans-3",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/work-sans/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/work-sans/latin.woff2",
+    "subset": "latin",
+    "weight": "100 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "111.93%",
+   "ascent": "83.09%",
+   "descent": "21.71%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "sora",
+  "name": "Sora",
+  "category": "sans",
+  "note": "Bold and technical, good for electronics and STEM.",
+  "variable": true,
+  "pairs": [
+   "inter",
+   "dm-sans",
+   "manrope"
+  ],
+  "files": [
+   {
+    "file": "/fonts/sora/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/sora/latin.woff2",
+    "subset": "latin",
+    "weight": "100 800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   800
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "113.73%",
+   "ascent": "85.29%",
+   "descent": "25.5%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "mukta",
+  "name": "Mukta",
+  "category": "sans",
+  "note": "Made for Hindi first, with matching English letters.",
+  "variable": false,
+  "pairs": [
+   "mukta",
+   "hind",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/mukta/devanagari-400.woff2",
+    "subset": "devanagari",
+    "weight": "400",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/mukta/latin-ext-400.woff2",
+    "subset": "latin-ext",
+    "weight": "400",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/mukta/latin-400.woff2",
+    "subset": "latin",
+    "weight": "400",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/mukta/devanagari-500.woff2",
+    "subset": "devanagari",
+    "weight": "500",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/mukta/latin-ext-500.woff2",
+    "subset": "latin-ext",
+    "weight": "500",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/mukta/latin-500.woff2",
+    "subset": "latin",
+    "weight": "500",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/mukta/devanagari-600.woff2",
+    "subset": "devanagari",
+    "weight": "600",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/mukta/latin-ext-600.woff2",
+    "subset": "latin-ext",
+    "weight": "600",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/mukta/latin-600.woff2",
+    "subset": "latin",
+    "weight": "600",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/mukta/devanagari-700.woff2",
+    "subset": "devanagari",
+    "weight": "700",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/mukta/latin-ext-700.woff2",
+    "subset": "latin-ext",
+    "weight": "700",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/mukta/latin-700.woff2",
+    "subset": "latin",
+    "weight": "700",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/mukta/devanagari-800.woff2",
+    "subset": "devanagari",
+    "weight": "800",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/mukta/latin-ext-800.woff2",
+    "subset": "latin-ext",
+    "weight": "800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/mukta/latin-800.woff2",
+    "subset": "latin",
+    "weight": "800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   500,
+   600,
+   700,
+   800
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "94.21%",
+   "ascent": "119.94%",
+   "descent": "56.47%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "hind",
+  "name": "Hind",
+  "category": "sans",
+  "note": "Compact Hindi and English for screens.",
+  "variable": false,
+  "pairs": [
+   "hind",
+   "mukta",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/hind/devanagari-400.woff2",
+    "subset": "devanagari",
+    "weight": "400",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/hind/latin-ext-400.woff2",
+    "subset": "latin-ext",
+    "weight": "400",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/hind/latin-400.woff2",
+    "subset": "latin",
+    "weight": "400",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/hind/devanagari-500.woff2",
+    "subset": "devanagari",
+    "weight": "500",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/hind/latin-ext-500.woff2",
+    "subset": "latin-ext",
+    "weight": "500",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/hind/latin-500.woff2",
+    "subset": "latin",
+    "weight": "500",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/hind/devanagari-600.woff2",
+    "subset": "devanagari",
+    "weight": "600",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/hind/latin-ext-600.woff2",
+    "subset": "latin-ext",
+    "weight": "600",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/hind/latin-600.woff2",
+    "subset": "latin",
+    "weight": "600",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/hind/devanagari-700.woff2",
+    "subset": "devanagari",
+    "weight": "700",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/hind/latin-ext-700.woff2",
+    "subset": "latin-ext",
+    "weight": "700",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/hind/latin-700.woff2",
+    "subset": "latin",
+    "weight": "700",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   500,
+   600,
+   700
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "96.23%",
+   "ascent": "109.63%",
+   "descent": "56.74%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "anek-devanagari",
+  "name": "Anek Devanagari",
+  "category": "sans",
+  "note": "Contemporary Hindi and English in one style.",
+  "variable": true,
+  "pairs": [
+   "anek-devanagari",
+   "mukta",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/anek-devanagari/devanagari.woff2",
+    "subset": "devanagari",
+    "weight": "100 800",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/anek-devanagari/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "100 800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/anek-devanagari/latin.woff2",
+    "subset": "latin",
+    "weight": "100 800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   100,
+   800
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "94.1%",
+   "ascent": "107.65%",
+   "descent": "73.59%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "baloo-2",
+  "name": "Baloo 2",
+  "category": "display",
+  "note": "Plump and playful in Hindi and English, for younger children.",
+  "variable": true,
+  "pairs": [
+   "mukta",
+   "nunito",
+   "hind"
+  ],
+  "files": [
+   {
+    "file": "/fonts/baloo-2/devanagari.woff2",
+    "subset": "devanagari",
+    "weight": "400 800",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/baloo-2/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "400 800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/baloo-2/latin.woff2",
+    "subset": "latin",
+    "weight": "400 800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   800
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "95.78%",
+   "ascent": "112.55%",
+   "descent": "54.71%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "fredoka",
+  "name": "Fredoka",
+  "category": "display",
+  "note": "Round and cheerful, for toys and early learning.",
+  "variable": true,
+  "pairs": [
+   "nunito",
+   "open-sans",
+   "figtree"
+  ],
+  "files": [
+   {
+    "file": "/fonts/fredoka/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "300 700",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/fredoka/latin.woff2",
+    "subset": "latin",
+    "weight": "300 700",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   300,
+   700
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Arial",
+   "size_adjust": "101.84%",
+   "ascent": "95.64%",
+   "descent": "23.17%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "merriweather",
+  "name": "Merriweather",
+  "category": "serif",
+  "note": "A book typeface, serious and easy to read.",
+  "variable": true,
+  "pairs": [
+   "source-sans-3",
+   "open-sans",
+   "merriweather"
+  ],
+  "files": [
+   {
+    "file": "/fonts/merriweather/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "300 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/merriweather/latin.woff2",
+    "subset": "latin",
+    "weight": "300 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   300,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Times New Roman",
+   "size_adjust": "122.09%",
+   "ascent": "80.59%",
+   "descent": "22.36%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "lora",
+  "name": "Lora",
+  "category": "serif",
+  "note": "Soft serif with a literary feeling.",
+  "variable": true,
+  "pairs": [
+   "source-sans-3",
+   "lora",
+   "inter"
+  ],
+  "files": [
+   {
+    "file": "/fonts/lora/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "400 700",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/lora/latin.woff2",
+    "subset": "latin",
+    "weight": "400 700",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   700
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Times New Roman",
+   "size_adjust": "115.2%",
+   "ascent": "87.33%",
+   "descent": "23.78%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "playfair-display",
+  "name": "Playfair Display",
+  "category": "serif",
+  "note": "High contrast and elegant, only for headings.",
+  "variable": true,
+  "pairs": [
+   "source-sans-3",
+   "lora",
+   "inter"
+  ],
+  "files": [
+   {
+    "file": "/fonts/playfair-display/latin-ext.woff2",
+    "subset": "latin-ext",
+    "weight": "400 900",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/playfair-display/latin.woff2",
+    "subset": "latin",
+    "weight": "400 900",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   900
+  ],
+  "devanagari": false,
+  "fallback": {
+   "local": "Times New Roman",
+   "size_adjust": "111.26%",
+   "ascent": "97.25%",
+   "descent": "22.56%",
+   "line_gap": "0%"
+  }
+ },
+ {
+  "slug": "martel",
+  "name": "Martel",
+  "category": "serif",
+  "note": "Serif for Hindi and English, like a printed book.",
+  "variable": false,
+  "pairs": [
+   "mukta",
+   "martel",
+   "noto-sans"
+  ],
+  "files": [
+   {
+    "file": "/fonts/martel/devanagari-400.woff2",
+    "subset": "devanagari",
+    "weight": "400",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/martel/latin-ext-400.woff2",
+    "subset": "latin-ext",
+    "weight": "400",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/martel/latin-400.woff2",
+    "subset": "latin",
+    "weight": "400",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/martel/devanagari-600.woff2",
+    "subset": "devanagari",
+    "weight": "600",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/martel/latin-ext-600.woff2",
+    "subset": "latin-ext",
+    "weight": "600",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/martel/latin-600.woff2",
+    "subset": "latin",
+    "weight": "600",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/martel/devanagari-700.woff2",
+    "subset": "devanagari",
+    "weight": "700",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/martel/latin-ext-700.woff2",
+    "subset": "latin-ext",
+    "weight": "700",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/martel/latin-700.woff2",
+    "subset": "latin",
+    "weight": "700",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   },
+   {
+    "file": "/fonts/martel/devanagari-800.woff2",
+    "subset": "devanagari",
+    "weight": "800",
+    "range": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+   },
+   {
+    "file": "/fonts/martel/latin-ext-800.woff2",
+    "subset": "latin-ext",
+    "weight": "800",
+    "range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+   },
+   {
+    "file": "/fonts/martel/latin-800.woff2",
+    "subset": "latin",
+    "weight": "800",
+    "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+   }
+  ],
+  "weights": [
+   400,
+   600,
+   700,
+   800
+  ],
+  "devanagari": true,
+  "fallback": {
+   "local": "Times New Roman",
+   "size_adjust": "123.32%",
+   "ascent": "91.22%",
+   "descent": "45.57%",
+   "line_gap": "0%"
+  }
+ }
+]
