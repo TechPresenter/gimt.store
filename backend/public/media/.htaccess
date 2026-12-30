@@ -1,0 +1,15 @@
+# Uploaded files are data: images only, never executed.
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(?!(?i:webp|png|jpe?g|svg)$)[^.]*$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule php_module>
+    php_flag engine off
+</IfModule>
+RemoveHandler .php .phtml .phar .cgi .pl .py
+<IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
+    Header set X-Content-Type-Options "nosniff"
+    Header set Content-Security-Policy "default-src 'none'; style-src 'unsafe-inline'"
+</IfModule>
