@@ -1,0 +1,270 @@
+{
+  "admin/cap.webp": {
+    "w": 344,
+    "h": 232
+  },
+  "admin/sidebar-book.webp": {
+    "w": 574,
+    "h": 363
+  },
+  "brand/apple-touch-icon.png": {
+    "w": 180,
+    "h": 180
+  },
+  "brand/icon-192.png": {
+    "w": 192,
+    "h": 192
+  },
+  "brand/icon-512.png": {
+    "w": 512,
+    "h": 512
+  },
+  "brand/icon-teal.png": {
+    "w": 192,
+    "h": 192
+  },
+  "brand/logo-light.svg": {
+    "w": 234,
+    "h": 48
+  },
+  "brand/logo-teal-light.svg": {
+    "w": 234,
+    "h": 48
+  },
+  "brand/logo-teal.svg": {
+    "w": 236,
+    "h": 48
+  },
+  "brand/logo.svg": {
+    "w": 236,
+    "h": 48
+  },
+  "brand/mark-teal.svg": {
+    "w": 66,
+    "h": 66
+  },
+  "brand/mark.svg": {
+    "w": 66,
+    "h": 66
+  },
+  "brand/og-default.jpg": {
+    "w": 1200,
+    "h": 630
+  },
+  "brand/placeholder.svg": {
+    "w": 800,
+    "h": 800
+  },
+  "brands/arihant.webp": {
+    "w": 329,
+    "h": 234
+  },
+  "brands/mcgraw-hill.webp": {
+    "w": 243,
+    "h": 238
+  },
+  "brands/ncert.webp": {
+    "w": 275,
+    "h": 250
+  },
+  "brands/oswaal.webp": {
+    "w": 622,
+    "h": 135
+  },
+  "brands/oxford.webp": {
+    "w": 424,
+    "h": 167
+  },
+  "brands/pearson.webp": {
+    "w": 308,
+    "h": 223
+  },
+  "brands/r-gupta.webp": {
+    "w": 483,
+    "h": 151
+  },
+  "brands/s-chand.webp": {
+    "w": 375,
+    "h": 230
+  },
+  "brands/wiley.webp": {
+    "w": 377,
+    "h": 98
+  },
+  "categories/art.webp": {
+    "w": 418,
+    "h": 301
+  },
+  "categories/books.webp": {
+    "w": 407,
+    "h": 311
+  },
+  "categories/ebooks.webp": {
+    "w": 302,
+    "h": 310
+  },
+  "categories/electronics.webp": {
+    "w": 440,
+    "h": 318
+  },
+  "categories/essentials.webp": {
+    "w": 421,
+    "h": 335
+  },
+  "categories/office.webp": {
+    "w": 337,
+    "h": 296
+  },
+  "categories/stationery.webp": {
+    "w": 391,
+    "h": 299
+  },
+  "categories/stem.webp": {
+    "w": 364,
+    "h": 299
+  },
+  "exam/book-stack.webp": {
+    "w": 894,
+    "h": 656
+  },
+  "exam/parliament.webp": {
+    "w": 570,
+    "h": 612
+  },
+  "exam/student-thumbs-up.webp": {
+    "w": 1062,
+    "h": 814
+  },
+  "footer/books-cap.webp": {
+    "w": 734,
+    "h": 392
+  },
+  "footer/neon-book.webp": {
+    "w": 684,
+    "h": 687
+  },
+  "hero/desk.webp": {
+    "w": 1079,
+    "h": 861
+  },
+  "hero/student.webp": {
+    "w": 967,
+    "h": 852
+  },
+  "icons/backpack.webp": {
+    "w": 151,
+    "h": 145
+  },
+  "icons/bank.webp": {
+    "w": 144,
+    "h": 122
+  },
+  "icons/bolt.webp": {
+    "w": 94,
+    "h": 118
+  },
+  "icons/ebook.webp": {
+    "w": 117,
+    "h": 117
+  },
+  "icons/fire.webp": {
+    "w": 132,
+    "h": 144
+  },
+  "icons/target.webp": {
+    "w": 142,
+    "h": 133
+  },
+  "icons/trophy.webp": {
+    "w": 133,
+    "h": 129
+  },
+  "payments/cashfree.webp": {
+    "w": 390,
+    "h": 152
+  },
+  "payments/mastercard.webp": {
+    "w": 279,
+    "h": 152
+  },
+  "payments/rupay.webp": {
+    "w": 375,
+    "h": 152
+  },
+  "payments/upi.webp": {
+    "w": 342,
+    "h": 152
+  },
+  "payments/visa.webp": {
+    "w": 294,
+    "h": 152
+  },
+  "promo/back-to-school.webp": {
+    "w": 629,
+    "h": 457
+  },
+  "promo/ebook-tablet.webp": {
+    "w": 463,
+    "h": 406
+  },
+  "promo/exam-stack.webp": {
+    "w": 490,
+    "h": 437
+  },
+  "promo/institution.webp": {
+    "w": 737,
+    "h": 406
+  },
+  "strip/art-craft.webp": {
+    "w": 208,
+    "h": 181
+  },
+  "strip/college-books.webp": {
+    "w": 241,
+    "h": 172
+  },
+  "strip/competitive.webp": {
+    "w": 190,
+    "h": 178
+  },
+  "strip/ebooks.webp": {
+    "w": 170,
+    "h": 196
+  },
+  "strip/electronics.webp": {
+    "w": 198,
+    "h": 187
+  },
+  "strip/office.webp": {
+    "w": 187,
+    "h": 170
+  },
+  "strip/school-books.webp": {
+    "w": 231,
+    "h": 188
+  },
+  "strip/stationery.webp": {
+    "w": 155,
+    "h": 201
+  },
+  "strip/stem.webp": {
+    "w": 191,
+    "h": 196
+  },
+  "strip/student-essentials.webp": {
+    "w": 190,
+    "h": 198
+  },
+  "trio/back-to-school.webp": {
+    "w": 767,
+    "h": 565
+  },
+  "trio/ebooks.webp": {
+    "w": 720,
+    "h": 573
+  },
+  "trio/stem.webp": {
+    "w": 835,
+    "h": 579
+  }
+}
